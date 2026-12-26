@@ -1,0 +1,74 @@
+/* ==========================================================================
+   ShopSphere Design System — Tokens
+   Palette: Warm Ivory, Deep Charcoal, Forest Green
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --color-ivory: #faf8f5;
+  --color-alabaster: #f2ede4;
+  --color-surface: #ffffff;
+  --color-surface-tinted: #f7f4ee;
+
+  --color-charcoal: #1c1f1d;
+  --color-charcoal-soft: #434945;
+  --color-muted: #656c67;
+
+  --color-forest: #1b4332;
+  --color-forest-hover: #2d6a4f;
+  --color-forest-deep: #122e22;
+  --color-sage-tint: #e8efe9;
+
+  --color-border: #e5dfd4;
+  --color-border-strong: #cfc7b8;
+
+  --color-accent-warm: #9a6b3f;
+  --color-badge-new: #1b4332;
+  --color-badge-low: #9a5b13;
+  --color-danger: #9b2c2c;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Fluid Type Scale (max <= 2.5 * min for WCAG 1.4.4 zoom support) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --text-2xl: clamp(1.625rem, 1.3rem + 1.5vw, 2.375rem);
+  --text-hero: clamp(2.125rem, 1.5rem + 2.8vw, 3.75rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgb(28 31 29 / 0.04);
+  --shadow-sm: 0 4px 14px rgb(28 31 29 / 0.06);
+  --shadow-md: 0 12px 28px rgb(28 31 29 / 0.1);
+  --shadow-lg: 0 24px 48px rgb(28 31 29 / 0.14);
+
+  /* Layout */
+  --container-max: 80rem;
+  --container-gutter: clamp(1rem, 3vw, 2.5rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-slow: 500ms;
+}
