@@ -108,6 +108,11 @@ button {
   inset-block-start: var(--space-4);
 }
 
+/* Ensure HTML hidden attribute always overrides component display utilities */
+[hidden] {
+  display: none !important;
+}
+
 /* Visually Hidden Utility */
 .sr-only {
   position: absolute;

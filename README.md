@@ -42,8 +42,6 @@ ShopSphere pairs a warm minimalist customer shopping experience (**warm ivory `#
 
 ## Screenshots
 
-> Add captured screenshots into `docs/screenshots/` and replace the placeholders below before publishing to GitHub:
-
 | Desktop Storefront (`1280×800`) | Mobile Catalog (`390×844`) |
 | :---: | :---: |
 | ![ShopSphere Homepage Desktop](docs/screenshots/homepage-desktop.png) | ![ShopSphere Catalog Mobile](docs/screenshots/catalog-mobile.png) |
@@ -68,6 +66,8 @@ ShopSphere/
 ├── package.json                # Optional local preview script (`npm start`)
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/            # Storefront & admin screenshots shown in README.md
 ├── css/
 │   ├── tokens.css              # Design tokens (ivory, charcoal, forest green)
 │   ├── base.css                # Reset, focus styles, reduced motion, skip link
